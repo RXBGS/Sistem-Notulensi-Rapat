@@ -1,0 +1,87 @@
+.bg-navbar {
+    color: #fff;
+    background-image: linear-gradient(90deg, #3FA2F6, #90EE90, #FFA500);
+}
+
+.color-button {
+    background-color: #87CEFA;
+}
+
+.font-color {
+    color: #000; /* Warna font hitam */
+    font-weight: 700; /* Menjadikan teks tebal */
+    font-family: 'Poppins', sans-serif; /* Menggunakan font Poppins */
+    text-transform: uppercase; /* Mengubah teks menjadi huruf besar */
+}
+
+.font-home{
+    color: #000; /* Warna font hitam */
+    font-weight: 700; /* Menjadikan teks tebal */
+    font-family: 'Poppins', sans-serif; /* Menggunakan font Poppins */
+    text-transform: uppercase; /* Mengubah teks menjadi huruf besar */
+}
+
+.dsbrd-font{
+    color:#000 ;
+}
+
+.bg-body {
+    background-image: url('images/kantorbps.jpg');
+    background-size: cover; /* Agar gambar menutupi seluruh elemen */
+    background-repeat: no-repeat; /* Agar gambar tidak diulang */
+    background-position: center center; /* Agar gambar berada di tengah */
+}
+
+.button-link {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #3FA2F6;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button-link:hover {
+    background-color: #FFA500;
+}
+
+
+/* #app {
+    background-image: url('/images/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+} */
+
+.card-body p {
+    margin-bottom: 0.5rem; /* Mengatur margin bawah menjadi lebih kecil */
+}
+
+.dash-notulen{
+    color: white;
+    font-weight: 700; /* Menjadikan teks tebal */
+    font-family: 'Poppins', sans-serif; /* Menggunakan font Poppins */
+    text-transform: uppercase; /* Mengubah teks menjadi huruf besar */
+}
+
+.card-notulen {
+    background-color: #f8c471;
+    color: #000;
+}
+
+.card-pegawai {
+    background-color: #85c1e9;
+    color: #000;
+}
+
+.pagination .page-link {
+    font-size: 0.8rem; /* Mengubah ukuran font pagination */
+    padding: 5px 10px; /* Mengatur padding untuk membuat tombol pagination lebih kecil */
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #007bff; /* Warna latar belakang tombol aktif */
+    border-color: #007bff; /* Warna border tombol aktif */
+}
